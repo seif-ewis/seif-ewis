@@ -7,9 +7,14 @@
 </p>
 
 ## 🚀 About me
+> Full-stack & mobile developer who likes shipping real products and digging into AI-driven security.
+
 - 💻 Building web & mobile apps with **TypeScript**, **Flutter (Dart)** and **Node.js**
 - 🛡️ Researching ML-based detection of unseen network attacks
 - 🌐 Studying networking (CCNA)
+
+## 📫 Find me
+- GitHub: [@seif-ewis](https://github.com/seif-ewis)
 
 ## 🛠️ Featured projects
 | Project | What it is | Stack |
