@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
+  <g opacity=".5">
+    <circle cx="120" cy="60" r="4" fill="#22d3ee"><animate attributeName="cy" values="60;40;60" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="90" r="6" fill="#a78bfa"><animate attributeName="cy" values="90;120;90" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="40" r="3" fill="#fff"><animate attributeName="opacity" values="1;.1;1" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="30" r="3" fill="#fff"><animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+  <path fill="#22d3ee" fill-opacity=".18" d="M0 210 Q150 170 300 210 T600 210 T900 210 V260 H0Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 210 Q150 170 300 210 T600 210 T900 210 V260 H0Z;M0 210 Q150 250 300 210 T600 210 T900 210 V260 H0Z;M0 210 Q150 170 300 210 T600 210 T900 210 V260 H0Z"/>
+  </path>
+  <path fill="#a78bfa" fill-opacity=".22" d="M0 230 Q150 200 300 230 T600 230 T900 230 V260 H0Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 230 Q150 200 300 230 T600 230 T900 230 V260 H0Z;M0 230 Q150 260 300 230 T600 230 T900 230 V260 H0Z;M0 230 Q150 200 300 230 T600 230 T900 230 V260 H0Z"/>
+  </path>
+  <text x="450" y="110" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="56" font-weight="700" fill="url(#txt)">Hi, I'm Seif 👋
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+  </text>
+  <text x="450" y="160" text-anchor="middle" font-family="Consolas,monospace" font-size="22" fill="#e2e8f0">
+    <tspan>Full-Stack Developer · Mobile · AI / Security</tspan>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.3;1" dur="2s" fill="freeze"/>
+  </text>
+</svg>
